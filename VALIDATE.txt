@@ -1,0 +1,31 @@
+$ orca plugin validate .
+/home/ubuntu/projects/orca-smart-titles has no orca-plugin.json or orca-catalog.json
+exit=1
+
+$ orca plugin validate . --json
+{
+  "id": "local",
+  "ok": false,
+  "error": {
+    "code": "invalid_argument",
+    "message": "/home/ubuntu/projects/orca-smart-titles has no orca-plugin.json or orca-catalog.json"
+  },
+  "_meta": {
+    "runtimeId": null
+  }
+}
+exit=1
+
+$ orca plugin list --json
+{
+  "id": "5b0f3d17-7881-4f7d-b349-0c9bd5007c9d",
+  "ok": false,
+  "error": {
+    "code": "runtime_error",
+    "message": "Plugin service is not available on this runtime"
+  },
+  "_meta": {
+    "runtimeId": "da876005-eb1d-44c1-adf5-c8daf59e6767"
+  }
+}
+exit=1
